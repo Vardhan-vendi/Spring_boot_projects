@@ -1,0 +1,19 @@
+package com.vardhan.bankaccountmanagementsystem.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.vardhan.bankaccountmanagementsystem.model.Account;
+import com.vardhan.bankaccountmanagementsystem.service.BankingServices;
+
+@RestController
+public class BankingAccountController {
+	@Autowired
+	BankingServices bankingServices;
+	
+	public Account createAccount(@RequestBody Account account ) {
+		return bankingServices.createAccount(account);
+	}
+
+}

@@ -1,0 +1,7 @@
+package com.vardhan.bankaccountmanagementsystem.model;
+
+public class Account {
+	Long accountId;
+	accountNumber
+
+}

@@ -1,0 +1,97 @@
+SPRING BOOT :
+-----------------
+application.properties(/resources)
+--------------------------------
+
+1. server port info
+		server.port = 2243
+2. database configuration 
+		spring.datasource.url = jdbc:mysql://localhost:3306/<database name>
+		spring.datasource.username = root
+		spring.datasource.password = root
+3. 	which database configuration
+		spring.datasource.driver-class-name = com.mysql.cj.jdbc.Driver
+
+4. jpa/hibernate configuration
+		spring.jpa.hibernate.ddl-auto = update
+		spring.jpa.sql-show = true
+		
+----------------------------------------------------------------
+
+1. @SpringBootApplication
+	
+	- combination of three major spring annotations
+		1. @SpringBootConfiguration - it identifies a class as source of spring cofiguration
+									- similar functionality as @Configuration
+		2. @EnableAutoConfiguration - automaticaly configures based on
+										I. Dependencies available in project
+										II. existing beans
+										III.properties in Application.properties
+										IV. classes available in classpath
+		3. @ComponentScan	- tells spring where to search for the Spring-managed components
+							- mainly searches in its package and its subpackages
+							- it discovers classes annotated with annotations like
+										- @Component
+										- @Repository
+										- @Entity
+										- @Bean
+										- @Service
+										- @Controller
+										- @RestController
+										
+- To run the Spring Application we use the SpringApplication.run(projectname.class,args);
+- Basic folders needed to create the Spring boot application are 
+			1. model - object's blueprint for both  java and database
+			2. repository - DTO(data transfer object)
+			3. service - validation and business logics
+			4. controller - write the Rest API's 
+			5. exceptions - handle the exceptions
+		
+		
+		
+1. model
+-------------
+- Used create the object template .
+- Acts as the type for the entities in the project.
+-  we use from the package : jakarta.persistence.
+				
+				- @Entity
+				- @Table(name = "table_name")
+				- @Id
+				- @GeneratedValue(Strategy = GenerationType.IDENTITY)
+- once the Application is started in server automatically the server , table is created
+- Hibernate write the queries(statements/preparedStatements)
+
+
+2. Repository:
+------------------
+- used to create the DTO(Data Transfer Object)  to perform the CRUD operations
+- we use the JPA(Java Persistence API) , which will give the pre defined methods to perform the CRUD operations.
+- To make it repo , we use 
+		@Repository - org.springframework.stereotype.Repository
+- here, we perform the application,
+			 we create the interface and extend it with 'JpaRepository' which is from
+			           *org.springframework.data.jpa.repository.JpaRepository*
+					   
+	eg:
+		public interface BankAccountRepo extends JpaRepository(Account,Long){}
+					here , 1st parameter is on which model type it works
+						   2nd parameter is type of primary key.
+						   
+- JpaRepository --- extends ---CrudRepository ,this contains the predefined methods like
+					
+					- save()
+					- findById()
+					- findAll()
+					- update()
+					- deleteAll()
+					
+ 3.service:
+ -----------
+ - we write the business logics and validations
+ - we use the Abstraction by creating the interface and then implement
+ - we use annotation  '@Service' from the package 'org.springframework.stereotype.Service'
+ 
+ 
+ 
+  

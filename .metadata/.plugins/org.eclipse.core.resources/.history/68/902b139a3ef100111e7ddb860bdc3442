@@ -1,0 +1,77 @@
+package com.vardhan.bankaccountmanagementsystem.service;
+
+import java.math.BigDecimal;
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.vardhan.bankaccountmanagementsystem.model.Account;
+import com.vardhan.bankaccountmanagementsystem.repository.BankAccountRepo;
+
+
+@Service
+public class BankingServicesImpl implements BankingServices{
+	
+	@Autowired
+	BankAccountRepo bankAccountRepo;
+
+	@Override
+	public Account createAccount(Account account) {
+		return bankAccountRepo.save(account);
+	}
+
+	@Override
+	public List<Account> getAllAccounts() {
+		
+		return bankAccountRepo.findAll();
+	}
+
+	@Override
+	public Account getAccountById(Long accountId) {
+		return bankAccountRepo.getReferenceById(accountId);
+	}
+
+	@Override
+	public Account getAccountByAccountNumber(String accountNumber) {
+		return bankAccountRepo.findByAccountNumber(accountNumber);
+	}
+
+	@Override
+	public Account updateAccount(Long accountId,Account account) {
+		Account currentAccount= getAccountById(accountId);
+		currentAccount.setAccountHolderName(account.getAccountHolderName());
+		currentAccount.setPhoneNumber(account.getPhoneNumber());
+		
+		return bankAccountRepo.save(currentAccount);
+	}
+
+	@Override
+	public void deleteAccount(Long accountId) {
+		bankAccountRepo.deleteById(accountId);
+		return;
+	}
+
+	
+	
+	@Override
+	public boolean depositAmount(String accountNumber, BigDecimal amount) {
+		if(! (amount.compareTo(BigDecimal.ZERO) > 0 )) {
+			return false;
+		}
+		
+		if(! bankAccountRepo.isAccountExists(accountNumber)) {
+			Account depositerAccount= bankAccountRepo.findByAccountNumber(accountNumber);
+			
+		}
+		return f;
+	}
+
+	@Override
+	public void withdrawAmount(String accountNumber, BigDecimal amount) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+
+}

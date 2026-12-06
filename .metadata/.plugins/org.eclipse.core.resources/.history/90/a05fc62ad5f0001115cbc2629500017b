@@ -1,0 +1,17 @@
+package com.vardhan.bankaccountmanagementsystem.service;
+
+
+@Service
+public interface BankingServices {
+	// create the AccountHolder
+	// getting all the accounts
+	// getting account the by id
+	// getting the account by account name 
+	// getting the account by email
+	// update the account
+	// delete the user
+	// deposit the amount
+	// withdraw the amount
+	
+
+}

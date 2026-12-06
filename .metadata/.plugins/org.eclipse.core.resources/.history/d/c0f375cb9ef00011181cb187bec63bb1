@@ -1,0 +1,19 @@
+spring.application.name=bankaccountmanagementsystem
+
+server.port = 2419
+
+
+#Database configuration
+
+spring.datasource.url = jdbc:mysql://localhost:3306/spring_projects
+spring.datasource.username = root
+spring.datasourse.password = root
+
+# mysql configuration
+
+spring.datasource.driver-class-name = com.mysql.cj.jdbc.Driver
+
+# jpa configuration
+
+spring.jpa.hybernate.ddl-auto = update
+spring.jpa.show-sql = true

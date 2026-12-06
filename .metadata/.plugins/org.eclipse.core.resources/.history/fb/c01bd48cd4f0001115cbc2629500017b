@@ -1,0 +1,7 @@
+package com.vardhan.bankaccountmanagementsystem.service;
+
+
+@Service
+public interface BankingServices {
+
+}

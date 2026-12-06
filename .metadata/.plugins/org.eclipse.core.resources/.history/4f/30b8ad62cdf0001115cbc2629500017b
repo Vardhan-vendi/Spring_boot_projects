@@ -1,0 +1,13 @@
+package com.vardhan.bankaccountmanagementsystem.model;
+
+import java.math.BigDecimal;
+
+
+public class Account {
+	Long accountId;
+	String accountNumber;
+	String accountHolderName;
+	String accountType;
+	BigDecimal currentBalance;
+
+}

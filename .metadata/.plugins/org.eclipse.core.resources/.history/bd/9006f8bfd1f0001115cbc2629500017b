@@ -1,0 +1,5 @@
+package com.vardhan.bankaccountmanagementsystem.repository;
+
+public interface BankAccountRepo {
+
+}
