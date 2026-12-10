@@ -1,49 +1,46 @@
-4:57:41 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
-4:57:41 Microsoft.Shutdown.TabStripModel.CloseAllTabs
-4:57:41 Microsoft.Shutdown.TabStripModel.CloseTabs
-4:57:41 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-4:57:41 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-4:57:41 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-4:57:41 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-4:57:41 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-4:57:41 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-4:57:41 Tab49 RenderProcessGone
-4:57:41 Microsoft.UnloadController.ClearUnloadState
-4:57:41 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-4:57:41 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-4:57:41 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-4:57:41 Microsoft.UnloadController.ClearUnloadState
-4:57:41 Browser49 Close Tab49 at 0
-4:57:41 Microsoft.Shutdown.OnWindowClosing
-4:57:41 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-4:57:41 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-4:57:41 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-4:57:41 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-4:57:41 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-4:57:41 Widget Closed: WebView2MinimalFrame
-4:57:41 Microsoft.UnloadController.TabStripEmpty
-4:57:41 Widget Closed: WebView2MinimalFrame
-4:57:41 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-4:57:41 Microsoft.Shutdown.OnWindowClosing
-4:57:41 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-4:57:41 Microsoft.Browser_Removed
-4:57:41 Widget Closed: WebView2MinimalFrame
-5:03:07 Tab58 StartNav638 #typed
-5:03:07 Tab58 FinishNav638
-5:03:07 Tab58 PageLoad
-5:03:15 Tab58 StartNav639 #typed
-5:03:15 Tab58 FinishNav639
-5:03:15 Tab58 PageLoad
-5:03:40 Tab58 StartNav640 #typed
-5:03:40 Tab58 FinishNav640
-5:03:40 Tab58 PageLoad
-5:03:47 Tab58 StartNav641 #typed
-5:03:47 Tab58 FinishNav641
-5:03:47 Tab58 PageLoad
-5:03:49 Tab58 StartNav642 #typed
-5:03:49 Tab58 FinishNav642
-5:03:49 Tab58 PageLoad
-5:03:50 Tab58 StartNav643 #typed
-5:03:50 Tab58 FinishNav643
-5:03:50 Tab58 PageLoad
-5:04:21 Microsoft.Shutdown.OnWindowClosing
+0:18:13 Tab1 StartNav14 #typed
+0:18:13 Tab1 FinishNav14
+0:18:13 Tab1 PageLoad
+0:18:29 Tab1 StartNav15 #typed
+0:18:29 Tab1 FinishNav15
+0:18:29 Tab1 PageLoad
+0:18:36 Tab1 StartNav16 #typed
+0:18:36 Tab1 FinishNav16
+0:18:36 Tab1 PageLoad
+0:20:46 Tab1 StartNav17 #typed
+0:20:46 Tab1 FinishNav17
+0:20:46 Tab1 PageLoad
+0:21:01 Tab1 StartNav18 #typed
+0:21:01 Tab1 FinishNav18
+0:21:01 Tab1 PageLoad
+0:21:01 Tab1 StartNav19 #typed
+0:21:01 Tab1 FinishNav19
+0:21:01 Tab1 PageLoad
+0:21:05 Tab1 StartNav20 #typed
+0:21:05 Tab1 FinishNav20
+0:21:05 Tab1 PageLoad
+0:21:06 Tab1 StartNav21 #typed
+0:21:06 Tab1 FinishNav21
+0:21:06 Tab1 PageLoad
+0:21:07 Tab1 StartNav22 #typed
+0:21:07 Tab1 FinishNav22
+0:21:07 Tab1 PageLoad
+0:21:11 Tab1 StartNav23 #typed
+0:21:11 Tab1 FinishNav23
+0:21:11 Tab1 PageLoad
+0:21:12 Tab1 StartNav24 #typed
+0:21:12 Tab1 FinishNav24
+0:21:12 Tab1 PageLoad
+0:21:13 Tab1 StartNav25 #typed
+0:21:13 Tab1 FinishNav25
+0:21:13 Tab1 PageLoad
+0:21:13 Tab1 StartNav26 #typed
+0:21:13 Tab1 FinishNav26
+0:21:13 Tab1 PageLoad
+0:21:16 Tab1 StartNav27 #typed
+0:21:16 Tab1 FinishNav27
+0:21:16 Tab1 PageLoad
+0:21:19 Tab1 StartNav28 #typed
+0:21:19 Tab1 FinishNav28
+0:21:19 Tab1 PageLoad
+0:24:20 Microsoft.Shutdown.OnWindowClosing
