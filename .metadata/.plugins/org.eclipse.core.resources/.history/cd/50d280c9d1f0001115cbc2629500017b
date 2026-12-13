@@ -1,9 +1,0 @@
-package com.vardhan.bankaccountmanagementsystem.repository;
-
-import org.springframework.data.jpa.repository.JpaRepository;
-
-import com.vardhan.bankaccountmanagementsystem.model.Account;
-
-public interface BankAccountRepo extends JpaRepository<Account, Long> {
-
-}

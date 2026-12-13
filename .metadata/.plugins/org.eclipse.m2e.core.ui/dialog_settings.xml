@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectImportWizardPage">
 		<list key="rootDirectory">
+			<item value="E:\VCUBE\JAVA SPRING BOOT PROJECTS\applicanttrackingsystem"/>
 			<item value="E:\VCUBE\JAVA SPRING BOOT PROJECTS\smartshipment_logisticstrackingsystem"/>
 			<item value="E:\VCUBE\JAVA SPRING BOOT PROJECTS\vehicleservicemanagementsystem"/>
 			<item value="E:\VCUBE\JAVA SPRING BOOT PROJECTS\bankaccountmanagementsystem"/>

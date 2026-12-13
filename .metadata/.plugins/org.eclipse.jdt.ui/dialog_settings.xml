@@ -5,6 +5,8 @@
 	<item key="org.eclipse.jdt.ui.last.selected.create.moduleinfo.comments" value="false"/>
 	<item key="org.eclipse.jdt.ui.last.selected.create.moduleinfo" value="false"/>
 	<section name="completion_proposal_size">
+		<item key="contextSelector.size.x" value="329"/>
+		<item key="contextSelector.size.y" value="209"/>
 	</section>
 	<section name="quick_assist_proposal_size">
 	</section>
@@ -95,6 +97,13 @@
 		<item key="DIALOG_Y_ORIGIN" value="55"/>
 		<item key="DIALOG_WIDTH" value="573"/>
 		<item key="DIALOG_HEIGHT" value="503"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-24|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="NewCompactCreationWizard.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="362"/>
+		<item key="DIALOG_Y_ORIGIN" value="106"/>
+		<item key="DIALOG_WIDTH" value="569"/>
+		<item key="DIALOG_HEIGHT" value="426"/>
 		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-24|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
 	</section>
 </section>

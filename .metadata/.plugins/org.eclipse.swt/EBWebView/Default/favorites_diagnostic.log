@@ -235,3 +235,202 @@
 2026-12-09 12:10:17.114: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-09 12:10:17.114: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-09 12:34:37.639: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:03:24.710: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:03:24.710: [INFO] Profiles total count: 1
+2026-12-12 10:03:24.710: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:03:24.710: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:03:24.710: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:03:24.710: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 10:03:24.710: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 10:03:24.710: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 10:03:24.710: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:03:48.058: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:05:27.591: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:05:27.591: [INFO] Profiles total count: 1
+2026-12-12 10:05:27.591: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:05:27.591: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:05:27.591: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:05:27.591: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 10:05:27.591: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 10:05:27.591: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 10:05:27.591: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:05:33.183: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:12:30.122: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:12:30.122: [INFO] Profiles total count: 1
+2026-12-12 10:12:30.122: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:12:30.122: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:12:30.122: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:12:30.122: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 10:12:30.122: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 10:12:30.122: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 10:12:30.122: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:12:33.261: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 10:13:35.102: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:13:35.102: [INFO] Profiles total count: 1
+2026-12-12 10:13:35.102: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:13:35.102: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-12 10:13:35.102: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-05T10:50:51.927Z
+2026-12-12 10:13:35.102: [INFO] OnDoneLoading sync enabled: 0
+2026-12-12 10:13:35.102: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-12 10:13:35.102: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-12 10:13:35.102: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-12 12:43:05.150: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 04:17:34.321: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:17:34.321: [INFO] Profiles total count: 1
+2026-12-13 04:17:34.321: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:17:34.321: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:17:34.321: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:17:34.321: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 04:17:34.321: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 04:17:34.321: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 04:17:34.321: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 04:20:20.971: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 04:22:04.466: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:22:04.466: [INFO] Profiles total count: 1
+2026-12-13 04:22:04.467: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:22:04.467: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:22:04.467: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:22:04.467: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 04:22:04.467: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 04:22:04.467: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 04:22:04.467: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 04:22:08.446: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 04:26:29.176: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:26:29.176: [INFO] Profiles total count: 1
+2026-12-13 04:26:29.176: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:26:29.176: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 04:26:29.176: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 04:26:29.176: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 04:26:29.176: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 04:26:29.176: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 04:26:29.176: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 08:29:58.582: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 12:16:48.853: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 12:16:48.853: [INFO] Profiles total count: 1
+2026-12-13 12:16:48.853: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 12:16:48.853: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 12:16:48.853: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 12:16:48.853: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 12:16:48.853: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 12:16:48.853: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 12:16:48.853: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 12:20:03.694: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 12:20:32.018: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 12:20:32.018: [INFO] Profiles total count: 1
+2026-12-13 12:20:32.018: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 12:20:32.018: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 12:20:32.018: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 12:20:32.018: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 12:20:32.018: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 12:20:32.018: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 12:20:32.018: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 13:34:18.444: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:12:26.364: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:12:26.364: [INFO] Profiles total count: 1
+2026-12-13 15:12:26.364: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:12:26.364: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:12:26.364: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:12:26.364: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:12:26.364: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:12:26.364: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:12:26.364: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:12:38.323: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:13:12.921: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:13:12.921: [INFO] Profiles total count: 1
+2026-12-13 15:13:12.921: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:13:12.921: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:13:12.921: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:13:12.921: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:13:12.921: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:13:12.921: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:13:12.921: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:13:26.330: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:21:21.921: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:21:21.921: [INFO] Profiles total count: 1
+2026-12-13 15:21:21.921: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:21:21.921: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:21:21.921: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:21:21.921: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:21:21.921: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:21:21.921: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:21:21.921: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:21:24.891: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:25:42.005: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:25:42.005: [INFO] Profiles total count: 1
+2026-12-13 15:25:42.005: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:25:42.005: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:25:42.005: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:25:42.005: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:25:42.005: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:25:42.005: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:25:42.005: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:26:06.899: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:26:57.804: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:26:57.804: [INFO] Profiles total count: 1
+2026-12-13 15:26:57.804: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:26:57.804: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:26:57.804: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:26:57.804: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:26:57.804: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:26:57.804: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:26:57.804: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:27:46.677: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:27:56.336: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:27:56.336: [INFO] Profiles total count: 1
+2026-12-13 15:27:56.336: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:27:56.336: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:27:56.336: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:27:56.336: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:27:56.336: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:27:56.336: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:27:56.336: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:27:58.885: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:07.171: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:07.171: [INFO] Profiles total count: 1
+2026-12-13 15:28:07.171: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:07.171: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:07.171: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:07.171: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:28:07.171: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:28:07.171: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:28:07.171: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:13.467: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:22.543: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:22.543: [INFO] Profiles total count: 1
+2026-12-13 15:28:22.543: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:22.543: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:22.543: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:22.543: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:28:22.543: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:28:22.543: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:28:22.543: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:26.302: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:36.653: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:36.653: [INFO] Profiles total count: 1
+2026-12-13 15:28:36.653: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:36.653: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:28:36.653: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:28:36.653: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:28:36.653: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:28:36.653: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:28:36.653: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:28:49.225: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:38:14.523: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:38:14.523: [INFO] Profiles total count: 1
+2026-12-13 15:38:14.523: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:38:14.523: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:38:14.523: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:38:14.523: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:38:14.523: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:38:14.523: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:38:14.523: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:38:19.458: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-13 15:38:22.920: [INFO] CurrentProfilePath: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:38:22.920: [INFO] Profiles total count: 1
+2026-12-13 15:38:22.920: [INFO] Profile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:38:22.920: [INFO] LastUsedProfileDir: E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-13 15:38:22.920: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-12T11:20:18.946Z
+2026-12-13 15:38:22.920: [INFO] OnDoneLoading sync enabled: 0
+2026-12-13 15:38:22.920: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-13 15:38:22.920: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-13 15:38:22.920: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
