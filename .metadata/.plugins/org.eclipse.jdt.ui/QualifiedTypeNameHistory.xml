@@ -37,17 +37,19 @@
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.service.UserService"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.mapper.UserMapper"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.User"/>
-    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.AccountStatus"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.UserRole"/>
     <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.RequestBody"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.UserServiceImpl"/>
-    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.exception.UserExceptions"/>
     <fullyQualifiedTypeName name="org.springframework.http.HttpStatus"/>
     <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.RequestParam"/>
     <fullyQualifiedTypeName name="java.util.List"/>
-    <fullyQualifiedTypeName name="org.springframework.http.ResponseEntity"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.dto.UserResponse"/>
     <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.repository.UserRepository"/>
-    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.exception.UserNotFoundException"/>
     <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.DeleteMapping"/>
+    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.model.AccountStatus"/>
+    <fullyQualifiedTypeName name="java.lang.NullPointerException"/>
+    <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.CrossOrigin"/>
+    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.exception.UserExceptions"/>
+    <fullyQualifiedTypeName name="com.vardhan.applicanttrackingsystem.exception.UserNotFoundException"/>
+    <fullyQualifiedTypeName name="org.springframework.http.ResponseEntity"/>
 </qualifiedTypeNameHistroy>

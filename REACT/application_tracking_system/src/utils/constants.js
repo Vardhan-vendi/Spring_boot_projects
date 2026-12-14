@@ -1,0 +1,1 @@
+export const USER_URI ="http://localhost:2416/userapi";

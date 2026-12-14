@@ -10,7 +10,7 @@ public class UserRequest {
 	@NotBlank(message = "valid name required")
 	@Pattern(regexp = "^[A_Za-z ]+$", message = "Name should contain only letters and spaces")
 	@Size(max = 30, message = "Name cannot exceed 30 characters")
-	String fullName;
+     private String fullName;
 
 	@NotBlank(message = "valid email required")
 	@Email(message = "enter valid email")

@@ -13,9 +13,9 @@ import com.vardhan.applicanttrackingsystem.model.UserRole;
 @Repository
 public interface UserRepository extends JpaRepository<User,Long>{
 
-	Optional<User> findByEmail(String email);
+	User findByEmail(String email);
 
-	Boolean exists(String email);
+	boolean existsByEmail(String email);;
 
 	List<User> findByRole(UserRole role);
 

@@ -5,6 +5,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -15,14 +16,17 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.vardhan.applicanttrackingsystem.exception.InValidPasswordException;
 import com.vardhan.applicanttrackingsystem.exception.UserNotFoundException;
 import com.vardhan.applicanttrackingsystem.model.AccountStatus;
+import com.vardhan.applicanttrackingsystem.model.dto.UserLogin;
 import com.vardhan.applicanttrackingsystem.model.dto.UserRequest;
 import com.vardhan.applicanttrackingsystem.model.dto.UserResponse;
 import com.vardhan.applicanttrackingsystem.service.UserService;
 
 @RestController
 @RequestMapping("/userapi")
+@CrossOrigin("http://localhost:5173")
 public class UserController {
 
 	@Autowired
@@ -126,5 +130,20 @@ public class UserController {
 			return ResponseEntity.status(HttpStatus.NOT_FOUND).body(ex.getMessage());
 		}
 		
+	}
+	
+	///USER LOGIN
+	
+	@PostMapping("/login")
+	public ResponseEntity<?> login(@RequestBody UserLogin request){
+		try {
+			return ResponseEntity.ok( userService.login(request));
+		}catch(UserNotFoundException ex) {
+			//NOT_FOUND --> 404
+			return ResponseEntity.status(HttpStatus.NOT_FOUND).body(ex.getMessage());
+		}catch(InValidPasswordException ex) {
+			//UNAUTHORIZED --> 401
+			return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(ex.getMessage());
+		}
 	}
 }

@@ -5,10 +5,12 @@ import java.util.List;
 
 import org.springframework.stereotype.Service;
 
+import com.vardhan.applicanttrackingsystem.exception.InValidPasswordException;
 import com.vardhan.applicanttrackingsystem.exception.UserNotFoundException;
 import com.vardhan.applicanttrackingsystem.model.AccountStatus;
 import com.vardhan.applicanttrackingsystem.model.User;
 import com.vardhan.applicanttrackingsystem.model.UserRole;
+import com.vardhan.applicanttrackingsystem.model.dto.UserLogin;
 import com.vardhan.applicanttrackingsystem.model.dto.UserRequest;
 import com.vardhan.applicanttrackingsystem.model.dto.UserResponse;
 import com.vardhan.applicanttrackingsystem.model.mapper.UserMapper;
@@ -55,7 +57,7 @@ public class UserServiceImpl implements UserService
 	/// GET USER BY EMAIL SERVICE
 	@Override
 	public UserResponse getUser(String email) {
-		 User user = userRepository.findByEmail(email).orElse(null);
+		 User user = userRepository.findByEmail(email);
 		 if(user == null) {
 			 throw new UserNotFoundException("USER WIH EMAIL : "+ email + " NOT FOUND.");
 		 }
@@ -77,7 +79,7 @@ public class UserServiceImpl implements UserService
 	/// CHECKING USER EXIST OR NOT SERVICE
 	@Override
 	public Boolean isUserExist(String email) {
-		return userRepository.exists(email);
+		return userRepository.existsByEmail(email);
 	
 	}
 	
@@ -153,6 +155,18 @@ public class UserServiceImpl implements UserService
 		
 	}
 
+	/// LOGIN THE USER
+	public UserResponse login(UserLogin request) {
+		
+		User user = userRepository.findByEmail(request.getEmail());
+		if(user == null) {
+			 throw new UserNotFoundException("USER WIH EMAIL : "+ request.getEmail() + " NOT FOUND.");
+		}
+		if(!user.getPassword().equals(request.getPassword())) {
+			throw new InValidPasswordException("INVALID PASSWORD");
+		}
+		return userMapper.toResponse(user);
+	}
 	
 
 }

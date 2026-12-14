@@ -2,9 +2,8 @@ package com.vardhan.applicanttrackingsystem.service;
 
 import java.util.List;
 
-import org.springframework.stereotype.Service;
-
 import com.vardhan.applicanttrackingsystem.model.AccountStatus;
+import com.vardhan.applicanttrackingsystem.model.dto.UserLogin;
 import com.vardhan.applicanttrackingsystem.model.dto.UserRequest;
 import com.vardhan.applicanttrackingsystem.model.dto.UserResponse;
 
@@ -33,4 +32,7 @@ public interface UserService {
 	public abstract Boolean deleteUser(Long userId);
 	//UPDATE THE STATUS OF USER BY ID
 	public abstract UserResponse updateAccountStatus(Long userId, AccountStatus status);
+	
+	//LOGIN
+	public abstract UserResponse login(UserLogin request);
 }
