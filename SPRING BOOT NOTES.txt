@@ -91,7 +91,11 @@ application.properties(/resources)
  - we write the business logics and validations
  - we use the Abstraction by creating the interface and then implement
  - we use annotation  '@Service' from the package 'org.springframework.stereotype.Service'
- 
- 
- 
-  
+
+
+
+Status code:
+--------------
+200 -- ok success
+201 -- created 
+409 -- conflict -- email already exist ,can not create the user
