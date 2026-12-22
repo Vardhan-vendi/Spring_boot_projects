@@ -1,0 +1,1 @@
+export const UserURI= "http://localhost:7777/user"
