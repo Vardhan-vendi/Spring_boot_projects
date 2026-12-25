@@ -19,3 +19,11 @@ export const registerUser = async (userInfo) => {
 
     return response.data;
 };
+export const loginUser = async (userInfo) => {
+    const response = await axios.post(
+        `${UserURI}/login`,
+        userInfo
+    );
+
+    return response.data;
+};

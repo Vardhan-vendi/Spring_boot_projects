@@ -2,13 +2,14 @@ package com.vardhan.taskmanagementsystem.service;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Optional;
 
 import org.springframework.stereotype.Service;
 
 import com.vardhan.taskmanagementsystem.exceptionhandlers.userhandlers.exceptions.EmailAlreadyExistsException;
+import com.vardhan.taskmanagementsystem.exceptionhandlers.userhandlers.exceptions.InvalidPasswordException;
 import com.vardhan.taskmanagementsystem.exceptionhandlers.userhandlers.exceptions.NoUserFoundException;
 import com.vardhan.taskmanagementsystem.model.mapper.usermapper.UserMapper;
+import com.vardhan.taskmanagementsystem.model.user.LoginRequestDTO;
 import com.vardhan.taskmanagementsystem.model.user.User;
 import com.vardhan.taskmanagementsystem.model.user.UserRequestDTO;
 import com.vardhan.taskmanagementsystem.model.user.UserResponseDTO;
@@ -39,6 +40,21 @@ public class UserServiceImpl implements UserService{
 		User savedUser = userRepo.save(user);
 		
 		return userMapper.toResponse(savedUser);
+	}
+	
+	
+	@Override 
+	public UserResponseDTO login(LoginRequestDTO request) {
+		User user = userRepo.findByEmail(request.getEmail()).orElseThrow(
+				()-> new NoUserFoundException("email : " + request.getEmail() + " not Found")
+				);
+		if(request.getPassword().equals(user.getPassword())) {
+			return userMapper.toResponse(user);
+		}
+		else {
+			throw new InvalidPasswordException("Incorrect password...!"); 
+		}
+			
 	}
 
 	@Override
@@ -73,7 +89,12 @@ public class UserServiceImpl implements UserService{
 			
 			return userMapper.toResponse(user);
 	}
-
+	@Override
+	public Boolean checkEmailAlreadyExists(String email) {
+		
+		boolean emailStatus = userRepo.existsByEmail(email);
+		return emailStatus;
+	}
 	@Override
 	public void updateUser() {
 		// TODO Auto-generated method stub

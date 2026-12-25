@@ -1,4 +1,4 @@
-package com.vardhan.applicanttrackingsystem;
+package com.vardhan.applicanttrackingsystem.controller;
 
 import java.util.List;
 

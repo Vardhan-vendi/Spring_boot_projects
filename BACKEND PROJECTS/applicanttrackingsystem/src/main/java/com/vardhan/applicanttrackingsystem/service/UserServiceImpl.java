@@ -1,4 +1,4 @@
-package com.vardhan.applicanttrackingsystem;
+package com.vardhan.applicanttrackingsystem.service;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -76,7 +76,7 @@ public class UserServiceImpl implements UserService
 		return response;
 	}
 	
-	/// CHECKING USER EXIST OR NOT SERVICE
+	/// CHECKING USER EXIST OR NOT 
 	@Override
 	public Boolean isUserExist(String email) {
 		return userRepository.existsByEmail(email);

@@ -196,10 +196,12 @@ const Register = () => {
           <input
             required
             type="text"
+            
             name="fullName"
             value={userInfo.fullName}
             onChange={onChangeHandler}
             className="border-0 border-b-2 border-gray-500 outline-none text-green-400 w-full"
+             autoComplete="off"
           />
         </div>
 
@@ -216,6 +218,7 @@ const Register = () => {
             onChange={onChangeHandler}
             onBlur={handleEmailCheck}
             className="text-green-400 border-0 border-b-2 border-gray-500 outline-none w-full"
+             autoComplete="off"
           />
 
           {status && <p className="text-red-500">Email already Exists...</p>}
@@ -235,6 +238,7 @@ const Register = () => {
             onChange={onChangeHandler}
             onBlur={mobileCheck}
             className="text-green-400 border-0 border-b-2 border-gray-500 outline-none w-full"
+             autoComplete="off"
           />
 
           {message && <p className="text-red-500">{message}</p>}

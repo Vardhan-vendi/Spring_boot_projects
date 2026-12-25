@@ -77,7 +77,7 @@ public class TaskSeviceImpl implements TaskService {
 	public List<TaskResponseDTO> getTasksAssignedByUser(Integer userId) {
 		userRepo.findById(userId).orElseThrow(()-> new NoUserFoundException("No user Found with ID : " + userId));
 		
-		List<Task> tasks = taskRepo.findByAssignedTo_UserId();
+		List<Task> tasks = taskRepo.findByAssignedTo_UserId(userId);
 		List<TaskResponseDTO> response = tasks.stream().map(taskMapper::toResponse).toList();
 		
 		return response;	
