@@ -27,3 +27,10 @@ export const loginUser = async (userInfo) => {
 
     return response.data;
 };
+
+export const getAllUsers = async ()=>{
+    const response = await axios.get( `${UserURI}/allusers`);
+    return response.data;
+
+}
+

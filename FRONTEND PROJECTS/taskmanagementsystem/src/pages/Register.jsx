@@ -1,6 +1,6 @@
 
 import { Link, useNavigate } from "react-router-dom";
-import image from "../../public/assets/dragon_register.jpg";
+import image from "/assets/dragon_register.jpg";
 import { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
 

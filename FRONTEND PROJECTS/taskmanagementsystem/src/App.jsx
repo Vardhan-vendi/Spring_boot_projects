@@ -1,9 +1,13 @@
 
 
-import IntroLayout from "./layouts/IntroLayout";
+import { Outlet } from "react-router-dom";
+
 
 const App = () => {
-  return <IntroLayout/>;
+  return  <>
+  <Outlet/>
+  </>;
+ 
 };
 
 export default App;

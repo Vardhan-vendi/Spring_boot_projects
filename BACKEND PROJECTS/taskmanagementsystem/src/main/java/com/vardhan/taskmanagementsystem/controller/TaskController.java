@@ -5,6 +5,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -20,6 +21,7 @@ import com.vardhan.taskmanagementsystem.model.task.TaskRequestDTO;
 import com.vardhan.taskmanagementsystem.model.task.TaskResponseDTO;
 import com.vardhan.taskmanagementsystem.service.TaskService;
 
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/tasks")
 public class TaskController {
@@ -27,7 +29,7 @@ public class TaskController {
 	TaskService taskService;
 	
 	@PostMapping("/newtask")
-	public ResponseEntity<?> createTask(@RequestBody TaskRequestDTO request ,@RequestParam Integer  createdBy) {
+	public ResponseEntity<?> createTask(@RequestBody TaskRequestDTO request ,@RequestParam Integer createdBy) {
 			try {
 				return ResponseEntity.status(HttpStatus.CREATED).body(taskService.createTask(request, createdBy));
 			}catch(NoUserFoundException  err ) {

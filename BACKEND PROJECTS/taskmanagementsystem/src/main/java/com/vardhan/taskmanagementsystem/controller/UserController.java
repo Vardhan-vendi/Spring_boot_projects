@@ -43,7 +43,7 @@ public class UserController {
 		
 	}
 	
-	@GetMapping("/allUsers")
+	@GetMapping("/allusers")
 	public ResponseEntity<List<UserResponseDTO>> getAllUsers() {
 			return ResponseEntity.ok(userService.getAllUsers());
 	}

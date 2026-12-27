@@ -1,10 +1,14 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import ice_dragon from "/assets/ice_dragon.jpg";
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { loginUser } from "../service/UserController";
 import { Eye, EyeOff } from "lucide-react";
+import { AuthContext } from "../context/AuthProvider";
 
 const Login = () => {
+
+  const navigate = useNavigate();
+  const {login} = useContext(AuthContext)
   const [userInfo, setuserInfo] = useState({
     email: "",
     password: "",
@@ -47,8 +51,10 @@ const Login = () => {
       setPasswordStatus(false);
       setSubmitStatus("");
       setErrorMessage("");
+      console.log("loggeduser :",loggedUser)
+      login(loggedUser)
+      navigate("/dashboard")
 
-      console.log(loggedUser)
     } catch (err) {
       setSubmitStatus(
         err.response?.data?.message || err.response?.data || "Login failed",
@@ -104,8 +110,6 @@ const Login = () => {
           <label className="text-white opacity-50 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-hover:-translate-y-1 transition-all duration-500 ease-in-out">
             Password
           </label>
-
-
           <div className="w-full flex relative">
             <input
               required
