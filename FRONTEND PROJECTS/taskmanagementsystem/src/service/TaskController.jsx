@@ -9,3 +9,9 @@ export const createTask = async (task,createdBy)=>{
    });
    return response.data
 }
+
+
+export const getAllTasks = async()=>{
+    const res = await axios.get(`${TaskURI}/alltasks`);
+    return res.data;
+}

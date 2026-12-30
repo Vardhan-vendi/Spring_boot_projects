@@ -173,7 +173,7 @@ const Register = () => {
   };
 
   return (
-    <div className="flex w-full border-white shadow-[0px_0px_15px_rgb(133,212,209)] border-2 rounded-2xl">
+    <div className="flex  border-white shadow-[0px_0px_15px_rgb(133,212,209)] border-2 rounded-2xl w-[70%]">
       <form
         className="flex-1 flex flex-col gap-3 justify-center items-center group p-5 rounded-l-2xl border w-full "
         onSubmit={submitHandler}

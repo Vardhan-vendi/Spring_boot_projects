@@ -180,7 +180,7 @@ const CreateTask = () => {
         </div>
 
         {/* Submit Button */}
-        <div className="col-span-2 row-start-4 flex justify-center items-center">
+        <div className="col-span-2 row-start-4 flex flex-col justify-center items-center">
           <button
             type="submit"
             onChange={handleOnchange}
@@ -190,7 +190,9 @@ const CreateTask = () => {
           >
             CREATE TASK
           </button>
+           {errorMessage && <p className="text-red-500">{errorMessage}</p>}
         </div>
+       
       </form>
     </div>
   );

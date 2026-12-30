@@ -11,6 +11,7 @@ import IntroLayout from './layouts/IntroLayout.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import AuthProvider from './context/AuthProvider.jsx'
 import TaskPage from './pages/TaskPage.jsx'
+import CreateTask from './components/CreateTask.jsx'
 
 
 const router = createBrowserRouter(
@@ -24,7 +25,8 @@ const router = createBrowserRouter(
     </Route>
     <Route path='/dashboard' element= {<DashboardLayout/>}>
       <Route index element = {<Dashboard/>}/>
-      <Route path='tasks' element= {<TaskPage/>}></Route>
+      <Route path='tasks' element= {<TaskPage/>}/>
+      <Route path='create' element= {<CreateTask/>}/>
     <Route/>
 
     </Route>

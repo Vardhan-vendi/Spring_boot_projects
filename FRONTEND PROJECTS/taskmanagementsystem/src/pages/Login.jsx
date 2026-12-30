@@ -81,7 +81,7 @@ const Login = () => {
     setShowPassword(p=>!p)
   }
   return (
-    <div className=" flex border-2 border-blue-300 w-full h-fit rounded-2xl  shadow-[5px_0_12px_rgba(235,235,235) ">
+    <div className=" flex border-2 border-blue-300 w-[70%] h-fit rounded-2xl  shadow-[5px_0_12px_rgba(235,235,235) ">
       <div className="h-[80%] flex-1  rounded-l-2xl">
         <img
           src={ice_dragon}

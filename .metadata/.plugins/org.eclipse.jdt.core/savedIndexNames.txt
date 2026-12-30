@@ -1,2 +1,0 @@
-INDEX VERSION 1.134+E:\VCUBE\JAVA SPRING BOOT PROJECTS\.metadata\.plugins\org.eclipse.jdt.core
-1865797976.index
